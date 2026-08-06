@@ -16,10 +16,10 @@ The application serves a trained **Scikit-Learn** regression pipeline via a **Fa
 ## Demo & Screenshots
 
 ### Input Form Interface
-![Input Form Interface](./assets/form.png)
+![Input Form Interface](./assests/form.png.png)
 
 ### Valuation Result Display
-![Valuation Result Display](./assets/result.png)
+![Valuation Result Display](./assests/result.png.png)
 
 ## 🏗️ Architecture Overview
 
