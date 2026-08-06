@@ -13,13 +13,13 @@ The application serves a trained **Scikit-Learn** regression pipeline via a **Fa
 
 ---
 
-## 📸 Demo & Screenshots
+## Demo & Screenshots
 
-| Input Form Interface | Valuation Result Display |
-| :---: | :---: |
-| *(Add form screenshot here)* | *(Add result screenshot here)* |
+### Input Form Interface
+![Input Form Interface](./assets/form.png)
 
----
+### Valuation Result Display
+![Valuation Result Display](./assets/result.png)
 
 ## 🏗️ Architecture Overview
 
