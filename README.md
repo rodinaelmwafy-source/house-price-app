@@ -129,9 +129,9 @@ house-price-project/
 
 | Metric | Output Value |
 | :--- | :--- |
-| **Mean Absolute Error (MAE)** | Reported in `house_price_model.ipynb` |
-| **Root Mean Squared Error (RMSE)** | Reported in `house_price_model.ipynb` |
-| **R² Score** | Reported in `house_price_model.ipynb` |
+| **Mean Absolute Error (MAE)** | 1191798.5854262782 |
+| **Root Mean Squared Error (RMSE)** | 3449503.960032991 |
+| **R² Score** | 0.8869942733718079 |
 
 ---
 
