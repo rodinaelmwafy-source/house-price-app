@@ -234,7 +234,7 @@ curl -X 'POST' \
 **Response `200 OK`:**
 ```json
 {
-  "predicted_price": 12500000.0
+  "predicted_price": 5780150.0
 }
 ```
 
